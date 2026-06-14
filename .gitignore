@@ -1,0 +1,17 @@
+# Ignore local Python virtual environment
+env/
+
+# Ignore dataset directory
+face-mask-detection-dataset/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Optional: ignore temporary files
+*.log
+*.tmp
+
+
+
+ 

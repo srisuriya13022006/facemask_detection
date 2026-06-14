@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['0', 'crowd density - v1 v1', 'people detection - v4 2023-11-04 9-25pm', 'people detection - v4 2023-11-04 9:25pm']
+
+roboflow:
+  workspace: poojhas-workspace
+  project: crowd-detection-rq6fw
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/poojhas-workspace/crowd-detection-rq6fw/dataset/1
